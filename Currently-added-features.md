@@ -83,6 +83,10 @@
 - os_switch2 
 - os_unknown 
 - os_type
+- sprite_get_xoffset
+- sprite_get_yoffset
+- sprite_get_width
+- sprite_get_height
 
 ## Stubbed
 - game_restart
