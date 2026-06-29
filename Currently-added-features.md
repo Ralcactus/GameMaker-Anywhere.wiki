@@ -87,6 +87,9 @@
 - sprite_get_yoffset
 - sprite_get_width
 - sprite_get_height
+- display_get_frequency
+- display_get_orientation
+- draw_self
 
 ## Stubbed
 - game_restart
